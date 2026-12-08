@@ -1,0 +1,102 @@
+@use "../variables"
+@use "sass:color"
+
+.footer
+  background-color: color.adjust(variables.$color-bg, $lightness: -5%)
+  padding: 18px 0 28px
+  border-top: 1px solid rgba(variables.$color-text, 0.035)
+
+  &__info-part
+    display: grid
+    grid-template-columns: 1.25fr 0.8fr 1fr 0.7fr
+    gap: 38px
+    align-items: start
+    min-height: 205px
+
+  &__logo
+    display: inline-block
+    margin-bottom: 10px
+
+    img
+      width: 132px
+      height: auto
+
+  &__slogan
+    font-size: 12px
+    color: variables.$color-muted
+
+  &__subtitle
+    font-family: variables.$font-title
+    font-size: 16px
+    line-height: 1.2
+    font-weight: 700
+    color: #a77cac
+    text-align: center
+    margin-bottom: 12px
+
+  &__list
+    display: flex
+    flex-direction: column
+    align-items: center
+    gap: 8px
+    list-style: none
+
+  &__link
+    display: block
+    font-size: 14px
+
+
+  &__contacts
+    text-align: center
+    font-size: 13px
+    color: variables.$color-muted
+
+  &__fast-request
+    text-align: center
+
+  &__legal-part
+    display: flex
+    justify-content: space-between
+    align-items: center
+    padding-top: 38px
+    border-top: 1px solid rgba(variables.$color-text, 0.10)
+    color: variables.$color-muted
+    font-size: 12px
+
+.contacts
+  &__phone
+    color: variables.$color-accent
+    font-size: 18px
+    font-weight: 700
+    margin-bottom: 4px
+
+  &__item
+    margin-bottom: 4px
+
+  &__text
+    font-size: 12px
+
+.fast-request
+  &__icons
+    display: flex
+    justify-content: center
+    gap: 18px
+    padding: 8px 12px
+    border: 1px solid rgba(variables.$color-text, 0.25)
+    border-radius: 16px
+
+  &__icon-link
+    display: flex
+    align-items: center
+    justify-content: center
+    width: 48px
+    height: 48px
+    background: #a77cac
+    border-radius: 50%
+    transition: transform 0.2s ease
+
+    img
+      width: 32px
+      height: 32px
+      object-fit: contain
+

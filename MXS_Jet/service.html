@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Кейтеринг и VIP-сервис на борту MXS Jet.">
+  <title>Услуги — MXS Jet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/service.css">
+<link rel="stylesheet" href="css/responsive.css">
+    <script src="js/navigation.js" defer></script>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body class="service-page">
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__grid">
+                <a href="index.html" class="header__logo logo" aria-label="MXS Jet — главная">
+                    <picture><source media="(max-width: 600px)" srcset="img/logo-mobile.svg"><img src="img/logo.svg" alt="MXS Jet" class="logo__image"></picture>
+                </a>
+                <nav id="site-navigation" class="header__nav" aria-label="Основная навигация">
+                    <ul class="header__nav-list">
+                        <li class="header__nav-item"><a href="catalog.html" class="header__nav-link">Флот</a></li>
+                        <li class="header__nav-item"><a href="service.html" class="header__nav-link is-active" aria-current="page">Услуги</a></li>
+                        <li class="header__nav-item"><a href="journal.html" class="header__nav-link">Программа</a></li>
+                        <li class="header__nav-item"><a href="#contacts" class="header__nav-link">Контакты</a></li>
+                    </ul>
+                </nav>
+                <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span><span></span></button>
+                <div class="header__account account">
+                    <a href="404.html" class="account__link" aria-label="Личный кабинет">
+                        <img src="img/icons/profile.svg" alt="" class="account__icon">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="service-main">
+      <section class="service-hero">
+        <div class="container service-hero__grid">
+          <div class="service-hero__copy">
+            <p class="service-hero__eyebrow">КЕЙТЕРИНГ И СЕРВИС</p>
+            <h1 class="service-hero__title">Высокая кухня<br> на высоте <span>11 000</span><br> метров</h1>
+            <a class="service-hero__button main-button" href="#service-menu"> <span class="service-button-desktop">Выбрать меню</span><span class="service-button-mobile">Рассчитать полет</span></a>
+          </div>
+          <div class="service-hero__visual">
+            <picture style="display: contents"><source media="(max-width: 600px)" srcset="img/service/table-mobile.webp"><img src="img/service/table.webp" alt="Сервировка стола в салоне бизнес-джета" fetchpriority="high"></picture>
+          </div>
+        </div>
+      </section>
+      <section class="service-steps" aria-label="Как организован сервис">
+        <div class="container service-steps__grid">
+          <article class="service-step">
+            <span class="service-step__number">01</span>
+            <h2>Персональное меню</h2>
+            <p>Шеф-повар адаптирует рецептуру под особенности полета.</p>
+          </article>
+          <span class="service-steps__arrow" aria-hidden="true">⟶</span>
+          <article class="service-step">
+            <span class="service-step__number">02</span>
+            <h2>Ресторан на борту</h2>
+            <p>Блюда готовятся непосредственно перед вылетом по специальным технологиям, сохраняющим идеальный вкус и текстуру в условиях измененного давления.</p>
+          </article>
+          <span class="service-steps__arrow" aria-hidden="true">⟶</span>
+          <article class="service-step">
+            <span class="service-step__number">03</span>
+            <h2>Высокая сервировка</h2>
+            <p>Бортпроводники первого класса сервируют стол коллекционным фарфором, хрусталем и подбирают винный ассамбляж из закрытых винных погребов.</p>
+          </article>
+        </div>
+      </section>
+      <section class="service-menu" id="service-menu" aria-label="Варианты меню">
+        <div class="container service-menu__grid">
+          <article class="service-menu__card">
+            <picture style="display: contents"><source media="(max-width: 600px)" srcset="img/service/img-1-mobile.webp"><img src="img/service/img-1.webp" alt="Европейское гастрономическое блюдо" loading="lazy"></picture>
+            <div><h2>Европейский<br>ассамбляж</h2><p>⭐Мишлен • Франция • Трюфель</p></div>
+          </article>
+          <article class="service-menu__card">
+            <picture style="display: contents"><source media="(max-width: 600px)" srcset="img/service/img-2-mobile.webp"><img src="img/service/img-2.webp" alt="Блюдо азиатской кухни" loading="lazy"></picture>
+            <div><h2>Азиатский<br>фьюжн</h2><p>Экзотика • Япония • Морепродукты</p></div>
+          </article>
+          <article class="service-menu__card">
+            <picture style="display: contents"><source media="(max-width: 600px)" srcset="img/service/img-3-mobile.webp"><img src="img/service/img-3.webp" alt="Веганское блюдо молекулярной кухни" loading="lazy"></picture>
+            <div><h2>Веганский<br>премиум</h2><p>Organic • Молекулярный шедевр • 0% Калорий</p></div>
+          </article>
+          <article class="service-menu__card">
+            <picture style="display: contents"><source media="(max-width: 600px)" srcset="img/service/img-4-mobile.webp"><img src="img/service/img-4.webp" alt="Бокал премиального напитка" loading="lazy"></picture>
+            <div><h2>Звездный<br>сомелье</h2><p>Exclusive • Выдержка 30+ • Редкие винтажи</p></div>
+          </article>
+        </div>
+      </section>
+      <section class="service-contact" aria-labelledby="service-contact-title">
+        <div class="container">
+          <div class="service-contact__panel">
+            <div class="service-contact__copy">
+              <h2 id="service-contact-title">Обсудить меню с<br><span>VIP-сомелье</span></h2>
+              <p>Оставьте запрос, и наш гастрономический эксперт свяжется с вами в течение 5 минут для создания эксклюзивной карты блюд под ваш рейс.</p>
+            </div>
+            <form class="service-contact__form" action="#" method="get">
+              <label class="visually-hidden" for="service-name">Ваше имя</label>
+              <input id="service-name" name="name" type="text" placeholder="Ваше имя" autocomplete="name" required>
+              <label class="visually-hidden" for="service-phone">Ваш номер телефона</label>
+              <input id="service-phone" name="phone" type="tel" placeholder="Ваш номер телефона" autocomplete="tel" required>
+              <button class="main-button" type="submit">ОТПРАВИТЬ ЗАПРОС</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer" id="contacts">
+        <div class="container footer__container">
+            <div class="footer__info-part">
+                <div class="footer__logo-block">
+                    <a href="index.html" class="footer__logo" aria-label="MXS Jet — главная">
+                        <picture><source media="(max-width: 600px)" srcset="img/logo-mobile.svg"><img src="img/logo.svg" alt="MXS Jet"></picture>
+                    </a>
+                    <p class="footer__slogan">Ваш персональный космос в облаках</p>
+                </div>
+                <nav class="footer__nav" aria-label="Навигация в подвале">
+                    <h2 class="footer__subtitle">НАВИГАЦИЯ</h2>
+                    <ul class="footer__list">
+                        <li><a href="catalog.html" class="footer__link">Флот</a></li>
+                        <li><a href="service.html" class="footer__link is-active" aria-current="page">Услуги</a></li>
+                        <li><a href="journal.html" class="footer__link">Программа</a></li>
+                        <li><a href="#contacts" class="footer__link">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="footer__contacts">
+                    <h2 class="footer__subtitle">VIP-СВЯЗЬ</h2>
+                    <p class="contacts__phone"><a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+                    <p class="contacts__item"><a href="mailto:charter@mxsjet.com">charter@mxsjet.com</a></p>
+                    <p class="contacts__text">Минск, Терминал-Колотушкино-16</p>
+                </div>
+                <div class="footer__fast-request">
+                    <h2 class="footer__subtitle">СЛУЖБА <br>ПОДДЕРЖКИ</h2>
+                    <div class="fast-request__icons">
+                        <a href="https://t.me" class="fast-request__icon-link" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><img src="img/icons/telegram.svg" alt=""></a>
+                        <a href="https://wa.me" class="fast-request__icon-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><img src="img/icons/whatsapp.svg" alt=""></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__legal-part">
+                <p class="legal-part__copyright">&copy; 2026 MXS Jet. Все права защищены</p>
+                <a href="#privacy" class="legal-part__link">Политика конфиденциальности</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

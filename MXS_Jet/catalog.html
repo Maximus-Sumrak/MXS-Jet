@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Флот MXS Jet — бизнес-джеты и суборбитальные воздушные суда.">
+    <title>Флот — MXS Jet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/catalog.css">
+<link rel="stylesheet" href="css/responsive.css">
+    <script src="js/navigation.js" defer></script>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body class="catalog-page">
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__grid">
+                <a href="index.html" class="header__logo logo" aria-label="MXS Jet — главная">
+                    <picture><source media="(max-width: 600px)" srcset="img/logo-mobile.svg"><img src="img/logo.svg" alt="MXS Jet" class="logo__image"></picture>
+                </a>
+                <nav id="site-navigation" class="header__nav" aria-label="Основная навигация">
+                    <ul class="header__nav-list">
+                        <li class="header__nav-item"><a href="catalog.html" class="header__nav-link is-active" aria-current="page">Флот</a></li>
+                        <li class="header__nav-item"><a href="service.html" class="header__nav-link">Услуги</a></li>
+                        <li class="header__nav-item"><a href="journal.html" class="header__nav-link">Программа</a></li>
+                        <li class="header__nav-item"><a href="#contacts" class="header__nav-link">Контакты</a></li>
+                    </ul>
+                </nav>
+                <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span><span></span></button>
+                <div class="header__account account">
+                    <a href="404.html" class="account__link" aria-label="Личный кабинет">
+                        <img src="img/icons/profile.svg" alt="" class="account__icon">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="catalog-main">
+        <div class="container catalog-container">
+            <section class="catalog-filters" aria-labelledby="filters-title">
+                <h1 class="catalog-filters__title" id="filters-title">Определите ваш класс комфорта</h1>
+                <div class="catalog-filters__grid">
+                    <button class="catalog-filter" type="button" aria-pressed="false">
+                        <span class="catalog-filter__text">Дальность полёта</span>
+                        <span class="catalog-filter__arrow" aria-hidden="true"></span>
+                    </button>
+                    <button class="catalog-filter" type="button" aria-pressed="false">
+                        <span class="catalog-filter__text">Количество пассажиров</span>
+                        <span class="catalog-filter__arrow" aria-hidden="true"></span>
+                    </button>
+                    <button class="catalog-filter" type="button" aria-pressed="false">
+                        <span class="catalog-filter__text">Тип джета (Бизнес / Суборбитальный)</span>
+                        <span class="catalog-filter__arrow" aria-hidden="true"></span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="fleet" aria-labelledby="fleet-title">
+                <h2 class="fleet__title" id="fleet-title">Мы предоставляем <span>широкий</span> выбор бизнес-джетов</h2>
+                <div class="fleet__grid">
+                    <article class="plane-card">
+                        <a class="plane-card__image-link" href="#contacts" aria-label="Запросить Cirrus Vision Jet SF50">
+                            <img src="img/planes/plane_1.webp" alt="Cirrus Vision Jet SF50" class="plane-card__image">
+                        </a>
+                        <div class="plane-card__info">
+                            <div class="plane-card__description">
+                                <h3 class="plane-card__name">Cirrus Vision Jet SF50</h3>
+                                <p class="plane-card__meta">5 мест • Высота: 9 450 метров</p>
+                            </div>
+                            <p class="plane-card__price">$3 000 / час</p>
+                        </div>
+                        <a class="plane-card__action" href="#contacts" aria-label="Запросить Cirrus Vision Jet SF50"><span class="plane-card__action-label" aria-hidden="true">ЗАБРОНИРОВАТЬ</span><span class="plane-card__action-arrow" aria-hidden="true">→</span></a>
+                    </article>
+
+                    <article class="plane-card">
+                        <a class="plane-card__image-link" href="#contacts" aria-label="Запросить Gulfstream G550">
+                            <img src="img/planes/plane_2.webp" alt="Gulfstream G550" class="plane-card__image">
+                        </a>
+                        <div class="plane-card__info">
+                            <div class="plane-card__description">
+                                <h3 class="plane-card__name">Gulfstream G550</h3>
+                                <p class="plane-card__meta">16 мест • Высота: 15 545 метров</p>
+                            </div>
+                            <p class="plane-card__price">$10 000 / час</p>
+                        </div>
+                        <a class="plane-card__action" href="#contacts" aria-label="Запросить Gulfstream G550"><span class="plane-card__action-label" aria-hidden="true">ЗАБРОНИРОВАТЬ</span><span class="plane-card__action-arrow" aria-hidden="true">→</span></a>
+                    </article>
+
+                    <article class="plane-card">
+                        <a class="plane-card__image-link" href="#contacts" aria-label="Запросить Cessna 525 CitationJet">
+                            <img src="img/planes/plane_3.webp" alt="Cessna 525 CitationJet" class="plane-card__image">
+                        </a>
+                        <div class="plane-card__info">
+                            <div class="plane-card__description">
+                                <h3 class="plane-card__name">Cessna 525 CitationJet</h3>
+                                <p class="plane-card__meta">5 мест • Высота: 12 500 метров</p>
+                            </div>
+                            <p class="plane-card__price">$3 200 / час</p>
+                        </div>
+                        <a class="plane-card__action" href="#contacts" aria-label="Запросить Cessna 525 CitationJet"><span class="plane-card__action-label" aria-hidden="true">ЗАБРОНИРОВАТЬ</span><span class="plane-card__action-arrow" aria-hidden="true">→</span></a>
+                    </article>
+
+                    <article class="plane-card">
+                        <a class="plane-card__image-link" href="#contacts" aria-label="Запросить HondaJet Elite II">
+                            <img src="img/planes/plane_4.webp" alt="HondaJet Elite II" class="plane-card__image">
+                        </a>
+                        <div class="plane-card__info">
+                            <div class="plane-card__description">
+                                <h3 class="plane-card__name">HondaJet Elite II</h3>
+                                <p class="plane-card__meta">6 мест • Высота: 13 100 метров</p>
+                            </div>
+                            <p class="plane-card__price">$3 600 / час</p>
+                        </div>
+                        <a class="plane-card__action" href="#contacts" aria-label="Запросить HondaJet Elite II"><span class="plane-card__action-label" aria-hidden="true">ЗАБРОНИРОВАТЬ</span><span class="plane-card__action-arrow" aria-hidden="true">→</span></a>
+                    </article>
+
+                    <article class="plane-card">
+                        <a class="plane-card__image-link" href="#contacts" aria-label="Запросить Embraer Praetor 600">
+                            <img src="img/planes/plane_5.webp" alt="Embraer Praetor 600" class="plane-card__image">
+                        </a>
+                        <div class="plane-card__info">
+                            <div class="plane-card__description">
+                                <h3 class="plane-card__name">Embraer Praetor 600</h3>
+                                <p class="plane-card__meta">9 мест • Высота: 13 716 метров</p>
+                            </div>
+                            <p class="plane-card__price">$5 500 / час</p>
+                        </div>
+                        <a class="plane-card__action" href="#contacts" aria-label="Запросить Embraer Praetor 600"><span class="plane-card__action-label" aria-hidden="true">ЗАБРОНИРОВАТЬ</span><span class="plane-card__action-arrow" aria-hidden="true">→</span></a>
+                    </article>
+
+                    <article class="plane-card">
+                        <a class="plane-card__image-link" href="#contacts" aria-label="Запросить Bombardier Global 7500">
+                            <img src="img/planes/plane_6.webp" alt="Bombardier Global 7500" class="plane-card__image">
+                        </a>
+                        <div class="plane-card__info">
+                            <div class="plane-card__description">
+                                <h3 class="plane-card__name">Bombardier Global 7500</h3>
+                                <p class="plane-card__meta">19 мест • Высота: 15 545 метров</p>
+                            </div>
+                            <p class="plane-card__price">$16 000/час</p>
+                        </div>
+                        <a class="plane-card__action" href="#contacts" aria-label="Запросить Bombardier Global 7500"><span class="plane-card__action-label" aria-hidden="true">ЗАБРОНИРОВАТЬ</span><span class="plane-card__action-arrow" aria-hidden="true">→</span></a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="jet-classes" aria-labelledby="jet-classes-title">
+                <h2 class="jet-classes__title" id="jet-classes-title">Тип джета (Бизнес / Суборбитальный)</h2>
+                <div class="jet-classes__list">
+                    <article class="jet-class">
+                        <h3 class="jet-class__name">Бизнес-класс</h3>
+                        <p class="jet-class__details">Дальность до 7 000 км • Стандартный кейтеринг • Доступ за 5 часов</p>
+                    </article>
+                    <article class="jet-class">
+                        <h3 class="jet-class__name">Первый класс</h3>
+                        <p class="jet-class__details">Дальность до 13 000 км • Мишленовское меню • Доступ за 3 часа</p>
+                    </article>
+                    <article class="jet-class jet-class--premium">
+                        <h3 class="jet-class__name">Космический VIP</h3>
+                        <p class="jet-class__details">Суборбитальные перелеты • Личный консьерж 24/7 • Мгновенный вылет</p>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer__container">
+            <div class="footer__info-part">
+                <div class="footer__logo-block">
+                    <a href="index.html" class="footer__logo" aria-label="MXS Jet — главная">
+                        <picture><source media="(max-width: 600px)" srcset="img/logo-mobile.svg"><img src="img/logo.svg" alt="MXS Jet"></picture>
+                    </a>
+                    <p class="footer__slogan">Ваш персональный космос в облаках</p>
+                </div>
+                <nav class="footer__nav" aria-label="Навигация в подвале">
+                    <h2 class="footer__subtitle">НАВИГАЦИЯ</h2>
+                    <ul class="footer__list">
+                        <li><a href="catalog.html" class="footer__link is-active" aria-current="page">Флот</a></li>
+                        <li><a href="service.html" class="footer__link">Услуги</a></li>
+                        <li><a href="journal.html" class="footer__link">Программа</a></li>
+                        <li><a href="#contacts" class="footer__link">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="footer__contacts">
+                    <h2 class="footer__subtitle">VIP-СВЯЗЬ</h2>
+                    <p class="contacts__phone"><a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+                    <p class="contacts__item"><a href="mailto:charter@mxsjet.com">charter@mxsjet.com</a></p>
+                    <p class="contacts__text">Минск, Терминал-Колотушкино-16</p>
+                </div>
+                <div class="footer__fast-request">
+                    <h2 class="footer__subtitle">СЛУЖБА <br>ПОДДЕРЖКИ</h2>
+                    <div class="fast-request__icons">
+                        <a href="https://t.me" class="fast-request__icon-link" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><img src="img/icons/telegram.svg" alt=""></a>
+                        <a href="https://wa.me" class="fast-request__icon-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><img src="img/icons/whatsapp.svg" alt=""></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__legal-part">
+                <p class="legal-part__copyright">&copy; 2026 MXS Jet. Все права защищены</p>
+                <a href="#privacy" class="legal-part__link">Политика конфиденциальности</a>
+            </div>
+        </div>
+    </footer>
+    <script src="js/catalog.js" defer></script>
+</body>
+</html>
