@@ -1,3 +1,5 @@
+@use "variables"
+
 .not-found
   &-page
     background: #281b2a
@@ -5,6 +7,7 @@
     min-height: 100vh
     display: flex
     flex-direction: column
+
   &-main
     flex: 1
     min-height: 640px
@@ -12,22 +15,23 @@
     justify-content: center
     align-items: center
     padding: 80px 20px
+
   &-content
     text-align: center
 
-    & h1
-      font: 700 clamp(28px,3vw,42px)/1.25 'Space Grotesk',sans-serif
-      margin: 0 0 16px
-
-    & > p:not(.not-found-code)
-      font: 400 16px/1.6 'Inter',sans-serif
-      color: #dfd5df
-      margin: 0 0 38px
-
   &-code
-    font: 700 clamp(120px,18vw,240px)/1 'Space Grotesk',sans-serif
-    color: #a38029
+    font: 700 clamp(120px,18vw,240px)/1 "Space Grotesk","Noto Sans", sans-serif
+    color: variables.$color-gold
     margin: 0 0 24px
+
+  &-content h1
+    font: 700 clamp(28px,3vw,42px)/1.25 "Space Grotesk","Noto Sans", sans-serif
+    margin: 0 0 16px
+
+  &-content>p:not(.not-found-code)
+    font: 400 16px/1.6 "Inter",sans-serif
+    color: variables.$color-soft-text
+    margin: 0 0 38px
 
   &-button
     display: inline-flex
@@ -36,8 +40,8 @@
     min-width: 230px
     min-height: 58px
     border-radius: 12px
-    background: #a38029
+    background: variables.$color-gold
     color: #fff
-    font: 700 18px 'Space Grotesk',sans-serif
+    font: 700 18px "Space Grotesk","Noto Sans", sans-serif
     box-shadow: 0 0 18px rgba(223,213,223,.35)
     text-decoration: none

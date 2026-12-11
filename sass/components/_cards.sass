@@ -1,98 +1,37 @@
 @use "../variables"
 
 .main-card
-  min-height: 224px
-  padding: 24px 16px
-  display: flex
-  flex-direction: column
-  align-items: center
-  justify-content: space-between
-  text-align: center
-  background: rgba(44, 34, 51, 0.35)
-  border: 1px solid rgba(210, 190, 210, 0.48)
+  background: rgba(44, 34, 51, 0.4)
+  backdrop-filter: blur(12px)
+  -webkit-backdrop-filter: blur(12px)
+  padding: 40px 35px
   border-radius: 16px
-  transition: border-color 0.3s ease, background-color 0.3s ease, transform 0.3s ease
-
-  &__title
-    max-width: 100%
-    font-family: variables.$font-title
-    font-size: 23px
-    line-height: 1.25
-    font-weight: 700
-    color: #a77cac
-
-  &__text
-    max-width: 340px
-    color: #e2dce4
-    font-size: 14px
-    line-height: 1.25
-
-.jet-card
-  background-color: variables.$color-card-bg
-  border: 1px solid rgba(variables.$color-text, 0.05)
-  border-radius: 12px
-  overflow: hidden
-  position: relative
-  transition: transform 0.3s ease, border-color 0.3s ease
-
-  &__image-wrapper
-    padding: 20px 20px 0
-
-  &__image
-    border-radius: 8px
-    width: 100%
-    object-fit: cover
-
-  &__content
-    padding: 20px
-    position: relative
-
-  &__header
-    display: flex
-    justify-content: space-between
-    align-items: center
-    margin-bottom: 8px
-
-  &__title
-    font-family: variables.$font-title
-    font-size: 18px
-    font-weight: 700
-
-  &__price
-    font-family: variables.$font-title
-    color: variables.$color-accent
-    font-weight: 700
-
-  &__meta
-    font-size: 13px
-    color: variables.$color-muted
-    margin-bottom: 15px
-
-  &__hover-action
-    display: flex
-    justify-content: space-between
-    align-items: center
-    opacity: 0
-    transform: translateY(10px)
-    transition: opacity 0.3s ease, transform 0.3s ease
-
-  &__btn
-    font-family: variables.$font-title
-    font-size: 12px
-    font-weight: 700
-    color: variables.$color-accent
-    letter-spacing: 1px
-    border-bottom: 1px dashed variables.$color-accent
-    padding-bottom: 2px
-
-    &:hover
-      color: variables.$color-text
-      border-color: variables.$color-text
-
+  border: 1px solid rgba(148, 38, 166, 0.15)
+  transition: border-color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease
   &:hover
-    border-color: rgba(variables.$color-accent, 0.3)
-    transform: translateY(-4px)
+    border-color: rgba(148, 38, 166, 0.6)
+    background-color: rgba(162, 123, 165, 0.15)
+    box-shadow: 0 8px 32px 0 rgba(148, 38, 166, 0.2)
+  &__title
+    font-family: "Space Grotesk", "Noto Sans", sans-serif
+    font-size: 22px
+    font-weight: 700
+    color: rgba(255, 255, 255, 0.9)
+    margin-bottom: 20px
+  &__text
+    color: #a49aa9
+    font-size: 15px
+    line-height: 1.6
 
-    .jet-card__hover-action
-      opacity: 1
-      transform: translateY(0)
+.safety
+  padding: 100px 0
+  &__title
+    font-family: "Space Grotesk", "Noto Sans", sans-serif
+    font-size: 32px
+    text-align: center
+    margin-bottom: 60px
+  &__grid
+    display: grid
+    grid-template-columns: repeat(3, 1fr)
+    gap: 30px
+

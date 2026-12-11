@@ -1,102 +1,58 @@
 @use "../variables"
-@use "sass:color"
 
 .footer
-  background-color: color.adjust(variables.$color-bg, $lightness: -5%)
-  padding: 18px 0 28px
-  border-top: 1px solid rgba(variables.$color-text, 0.035)
-
-  &__info-part
-    display: grid
-    grid-template-columns: 1.25fr 0.8fr 1fr 0.7fr
-    gap: 38px
-    align-items: start
-    min-height: 205px
-
-  &__logo
-    display: inline-block
-    margin-bottom: 10px
-
-    img
-      width: 132px
-      height: auto
-
-  &__slogan
-    font-size: 12px
-    color: variables.$color-muted
-
-  &__subtitle
-    font-family: variables.$font-title
-    font-size: 16px
-    line-height: 1.2
-    font-weight: 700
-    color: #a77cac
+  background-color: rgb(26.1181818182, 19.9727272727, 30.7272727273)
+  padding: 70px 0 30px
+  border-top: 1px solid rgba(255, 255, 255, 0.05)
+  &__nav
+    display: flex
+    flex-direction: column
+    gap: 15px
+  &__nav .footer__link
+    font-family: "Inter", sans-serif
+    font-size: 18px
+    color: #ffffff
+    transition: color 0.3s ease
+    display: flex
+    align-items: center
+    justify-content: center
+    padding: 10px 20px
+    width: 100%
+    height: 100%
     text-align: center
-    margin-bottom: 12px
-
+  &__info-part
+    display: flex
+    justify-content: space-between
+    align-items: flex-start
+    margin-bottom: 5px
+  &__subtitle
+    font-family: "Space Grotesk", "Noto Sans", sans-serif
+    font-size: 14px
+    letter-spacing: 1px
+    color: #d4af37
+    margin-bottom: 20px
   &__list
     display: flex
     flex-direction: column
-    align-items: center
-    gap: 8px
     list-style: none
-
-  &__link
-    display: block
-    font-size: 14px
-
-
+    gap: 8px
+  &__list li
+    border: 0.5px solid transparent
+    border-radius: 4px
+    transition: border-color 0.3s ease, background-color 0.3s ease
+  &__list li:hover
+    border-color: variables.$color-outline
+    background-color: rgba(162, 123, 165, 0.35)
   &__contacts
-    text-align: center
-    font-size: 13px
-    color: variables.$color-muted
-
-  &__fast-request
-    text-align: center
-
-  &__legal-part
+    font-size: 15px
+    color: #a49aa9
     display: flex
-    justify-content: space-between
-    align-items: center
-    padding-top: 38px
-    border-top: 1px solid rgba(variables.$color-text, 0.10)
-    color: variables.$color-muted
-    font-size: 12px
-
-.contacts
-  &__phone
-    color: variables.$color-accent
-    font-size: 18px
-    font-weight: 700
-    margin-bottom: 4px
-
-  &__item
-    margin-bottom: 4px
-
-  &__text
-    font-size: 12px
-
-.fast-request
-  &__icons
+    flex-direction: column
+    gap: 12px
+  &__fast-request .fast-request__icons
     display: flex
-    justify-content: center
-    gap: 18px
-    padding: 8px 12px
-    border: 1px solid rgba(variables.$color-text, 0.25)
-    border-radius: 16px
-
-  &__icon-link
-    display: flex
-    align-items: center
-    justify-content: center
-    width: 48px
-    height: 48px
-    background: #a77cac
-    border-radius: 50%
+    gap: 15px
+  &__fast-request .fast-request__icons .fast-request__icon-link:hover
+    transform: translateY(-2px)
     transition: transform 0.2s ease
-
-    img
-      width: 32px
-      height: 32px
-      object-fit: contain
 

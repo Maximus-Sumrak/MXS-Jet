@@ -1,83 +1,87 @@
-.journal
-  &-page
-    background: #281b2a
-    color: #fff
-  &-main
-    background: #281b2a
-  &-hero
-    height: 500px
-    background: linear-gradient(180deg,rgba(0,0,0,0) 0%,#281b2a 100%),url('../img/journal/hero-block.webp') center center/cover no-repeat
-    &__inner
-      padding: 10px
-      height: 100%
-    &__category
-      font: 700 18px/23px 'Space Grotesk', 'Noto Sans', sans-serif
-      color: #a38029
-      margin: 0 0 10px
-    &__meta
-      font: 500 14px/18px 'Space Grotesk', 'Noto Sans', sans-serif
-      color: rgba(255,255,255,.5)
-      margin: 10px 0 0
+@use "variables"
 
-    & h1
-      font: 700 64px/1.875 'Space Grotesk', 'Noto Sans', sans-serif
-      letter-spacing: -.02em
-      margin: 0
-      max-width: 1180px
-  &-article
-    min-height: 758px
-    &__inner
-      max-width: 800px
-      margin: 0 auto
-      padding: 24px 0
-      display: flex
-      flex-direction: column
-      gap: 24px
-    &  h2
-      font: 700 28px/36px 'Space Grotesk', 'Noto Sans', sans-serif
-      text-align: center
-      margin: 0
-    & p
-      font: 400 16px/20px 'Space Grotesk', 'Noto Sans', sans-serif
-      color: rgba(255,255,255,.8)
-      margin: 0
-      &.journal-article__lead
-          font-size: 18px
-          line-height: 23px
-    & blockquote
-      box-sizing: border-box
-      border-left: 3px solid #a38029
-      margin: 0
-      padding: 48px 12px
-      font: italic 22px/27px 'Inter',sans-serif
-      color: #fff
-  &-gallery
-    height: 527px
-    &__grid
-      height: 100%
-      display: grid
-      grid-template-columns: 690px minmax(0,1fr)
-      column-gap: 24px
-      align-items: start
-      padding-top: 24px
-    &__cabin
-      height: 479px
-      border-radius: 16px
-      overflow: hidden
-      & img
-        width: 100%
-        height: 100%
-        object-fit: cover
-        object-position: center
-    &__orbit
-      height: 479px
-      display: flex
-      justify-content: flex-end
-      align-items: center
-      overflow: hidden
-      & img
-        width: 440px
-        height: 479px
-        object-fit: cover
-        clip-path: ellipse(48% 50% at 52% 50%)
+.journal-page
+  background: #281b2a
+  color: #fff
+
+.journal-main
+  background: #281b2a
+
+.journal-hero
+  height: 500px
+  background: linear-gradient(180deg,rgba(0,0,0,0) 0%,#281b2a 100%),url("../img/journal/hero-block.webp") center center/cover no-repeat
+  &__inner
+    padding: 10px
+    height: 100%
+  &__category
+    font: 700 18px/23px "Space Grotesk","Noto Sans", sans-serif
+    color: variables.$color-gold
+    margin: 0 0 10px
+  & h1
+    font: 700 64px/1.875 "Space Grotesk","Noto Sans", sans-serif
+    letter-spacing: -.02em
+    margin: 0
+    max-width: 1180px
+  &__meta
+    font: 500 14px/18px "Space Grotesk","Noto Sans", sans-serif
+    color: rgba(255,255,255,.5)
+    margin: 10px 0 0
+
+.journal-article
+  min-height: 758px
+  &__inner
+    max-width: 800px
+    margin: 0 auto
+    padding: 24px 0
+    display: flex
+    flex-direction: column
+    gap: 24px
+  & h2
+    font: 700 28px/36px "Space Grotesk","Noto Sans", sans-serif
+    text-align: center
+    margin: 0
+  & p
+    font: 400 16px/20px "Space Grotesk","Noto Sans", sans-serif
+    color: rgba(255,255,255,.8)
+    margin: 0
+  & p.journal-article__lead
+    font-size: 18px
+    line-height: 23px
+  & blockquote
+    box-sizing: border-box
+    border-left: 3px solid #a38029
+    margin: 0
+    padding: 48px 12px
+    font: italic 22px/27px "Inter",sans-serif
+    color: #fff
+
+.journal-gallery
+  height: 527px
+  &__grid
+    height: 100%
+    display: grid
+    grid-template-columns: 690px minmax(0,1fr)
+    column-gap: 24px
+    align-items: start
+    padding-top: 24px
+  &__cabin
+    height: 479px
+    border-radius: 16px
+    overflow: hidden
+  &__cabin img
+    width: 100%
+    height: 100%
+    object-fit: cover
+    object-position: center
+  &__orbit
+    height: 479px
+    display: flex
+    justify-content: flex-end
+    align-items: center
+    overflow: hidden
+  &__orbit img
+    width: 440px
+    height: 479px
+    object-fit: cover
+    clip-path: ellipse(48% 50% at 52% 50%)
 

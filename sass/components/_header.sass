@@ -1,54 +1,33 @@
 @use "../variables"
 
 .header
-  padding: 14px 0 12px
-
+  padding: 25px 0
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05)
   &__grid
-    display: grid
-    grid-template-columns: 1fr minmax(420px, 590px) 1fr
+    display: flex
     align-items: center
-    min-height: 60px
-
+    justify-content: space-between
   &__logo
-    justify-self: start
-
-    img
-      width: 132px
-      height: auto
-
-  &__nav
-    justify-self: center
-    width: 100%
-    border: 1px solid rgba(variables.$color-text, 0.28)
-    border-bottom-color: rgba(variables.$color-text, 0.12)
-    border-radius: 13px
-    box-shadow: 0 5px 12px rgba(255, 255, 255, 0.04)
-
+    font-family: "Space Grotesk", "Noto Sans", sans-serif
+    font-weight: 700
+    font-size: 24px
+    letter-spacing: 1px
+    color: #d4af37
   &__nav-list
-    display: grid
-    grid-template-columns: repeat(4, 1fr)
+    display: flex
     list-style: none
-
+    gap: 10px
   &__nav-item
-    text-align: center
-
+    padding: 10px 20px
+    border: 0.5px solid transparent
+    transition: border-color 0.3s ease, background-color 0.3s ease, border-radius 0.3s ease
+  &__nav-item:hover
+    border-color: variables.$color-outline
+    border-radius: 4px
+    background-color: rgba(162, 123, 165, 0.35)
   &__nav-link
-    display: block
-    padding: 17px 10px
-    font-size: 14px
     font-weight: 500
-
-
+    letter-spacing: 0.5px
   &__account
-    justify-self: end
-
-.account
-  &__link
-    display: block
-    width: 60px
-    height: 60px
-
-  &__icon
-    width: 100%
-    height: 100%
-    object-fit: contain
+    display: flex
+    align-items: center

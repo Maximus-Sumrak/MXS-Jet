@@ -1,0 +1,362 @@
+@use "../variables"
+
+html
+  scroll-behavior: smooth
+
+body
+  line-height: 1.5
+
+button, input
+  font: inherit
+
+.container
+  width: min(100% - 48px, 1200px)
+  max-width: 1200px
+
+.header
+  padding: 14px 0 12px
+  border: 0
+  &__grid
+    display: grid
+    grid-template-columns: 1fr minmax(420px, 590px) 1fr
+    align-items: center
+    min-height: 60px
+  &__logo
+    justify-self: start
+  &__logo img
+    width: 132px
+    height: auto
+  &__nav
+    justify-self: center
+    width: 100%
+    border: 1px solid rgba(255,255,255,.28)
+    border-bottom-color: rgba(255,255,255,.12)
+    border-radius: 13px
+    box-shadow: 0 5px 12px rgba(255,255,255,.04)
+  &__nav-list
+    display: grid
+    grid-template-columns: repeat(4,1fr)
+    list-style: none
+    gap: 0
+  &__nav-item
+    padding: 0
+    border: 0
+  &__nav-link
+    display: block
+    padding: 17px 10px
+    font-size: 14px
+    font-weight: 500
+    text-align: center
+    letter-spacing: 0
+  &__nav-link:hover
+    color: #c18bc5
+  &__account
+    justify-self: end
+
+.account
+  &__link
+    display: block
+    width: 60px
+    height: 60px
+  &__icon
+    width: 100%
+    height: 100%
+    object-fit: contain
+
+.hero
+  padding: 130px 0 105px
+  &__grid
+    display: grid
+    grid-template-columns: minmax(0,1.15fr) minmax(360px,.85fr)
+    align-items: center
+    gap: 54px
+  &__label
+    font-size: 14px
+    color: #a77cac
+    letter-spacing: 0
+    margin-bottom: 22px
+  &__title
+    display: flex
+    flex-direction: column
+    gap: 34px
+    font-size: clamp(42px,4.2vw,64px)
+    line-height: 1.08
+    margin-bottom: 22px
+  &__title-accent
+    color: variables.$color-gold
+  &__description
+    color: #fff
+    font-size: 16px
+    line-height: 1.4
+    margin-bottom: 68px
+    max-width: 600px
+  &__button
+    min-width: 460px
+    min-height: 90px
+    display: inline-flex
+    align-items: center
+    justify-content: center
+  &__image-block
+    position: relative
+    display: flex
+    justify-content: center
+    align-items: center
+  &__image-block::after
+    content: ""
+    position: absolute
+    inset: 8% -5%
+    background: radial-gradient(ellipse,rgba(212,175,55,.12),transparent 68%)
+    z-index: -1
+  &__image
+    width: 100%
+    max-width: 500px
+    aspect-ratio: 1.28
+    object-fit: contain
+    border-radius: 50% / 34%
+
+.main-button
+  display: inline-flex
+  align-items: center
+  justify-content: center
+  background: variables.$color-gold
+  color: #fff
+  font-family: "Space Grotesk","Noto Sans", sans-serif
+  font-size: 16px
+  font-weight: 700
+  border-radius: 16px
+  box-shadow: 0 0 27px rgba(223,213,223,.42)
+  &:hover
+    background: #b18d32
+    box-shadow: 0 0 35px rgba(223,213,223,.58)
+
+.calculator
+  padding: 0 0 60px
+  &__content
+    min-height: 200px
+    height: auto
+    padding: 34px 4px 28px
+    background: rgba(255,255,255,.055)
+    border: 1px solid #9426a6
+    border-radius: 20px
+  &__title
+    font-family: "Space Grotesk","Noto Sans", sans-serif
+    font-size: 28px
+    line-height: 1.2
+    margin-bottom: 30px
+  &__form
+    width: 100%
+
+.calculator-grid
+  display: grid
+  grid-template-columns: repeat(12,minmax(0,1fr))
+  gap: 8px
+  align-items: end
+
+.calculator
+  &__field-cover
+    grid-column: span 2
+    display: flex
+    flex-direction: column
+    justify-content: flex-end
+    min-width: 0
+    min-height: 56px
+    height: auto
+    gap: 6px
+  &__label
+    font-size: 14px
+    color: #a49aa9
+    text-align: center
+    text-transform: none
+    letter-spacing: 0
+    white-space: nowrap
+  &__input
+    width: 100%
+    min-width: 0
+    height: 32px
+    padding: 4px 8px 8px
+    background: transparent
+    border: 0
+    border-bottom: 1px solid #a38029
+    color: #fff
+    font-family: "Inter",sans-serif
+    font-size: 14px
+    text-align: center
+    outline: none
+    color-scheme: dark
+  &__input::placeholder
+    color: rgba(255,255,255,.45)
+  &__input:focus
+    border-bottom-color: #fff
+  &__spacer
+    grid-column: span 1
+    min-height: 1px
+  &__button
+    grid-column: span 3
+    width: 100%
+    min-height: 76px
+  &__input--number
+    -moz-appearance: textfield
+
+.calculator__input--number::-webkit-outer-spin-button,.calculator__input--number::-webkit-inner-spin-button
+  -webkit-appearance: none
+  margin: 0
+
+.safety
+  padding: 18px 0 50px
+  &__title
+    font-family: "Space Grotesk","Noto Sans", sans-serif
+    font-size: 28px
+    line-height: 1.25
+    margin-bottom: 34px
+  &__grid
+    display: grid
+    grid-template-columns: repeat(3,minmax(0,1fr))
+    gap: 24px
+
+.main-card
+  min-height: 224px
+  padding: 24px 16px
+  display: flex
+  flex-direction: column
+  align-items: center
+  justify-content: space-between
+  text-align: center
+  background: rgba(44,34,51,.35)
+  border: 1px solid rgba(210,190,210,.48)
+  border-radius: 16px
+  &__title
+    font-family: "Space Grotesk","Noto Sans", sans-serif
+    font-size: 23px
+    line-height: 1.25
+    color: #a77cac
+    margin-bottom: 0
+  &__text
+    max-width: 340px
+    color: #e2dce4
+    font-size: 14px
+    line-height: 1.25
+
+.footer
+  background: #17101b
+  padding: 18px 0 28px
+  border-top: 1px solid rgba(255,255,255,.035)
+  &__info-part
+    display: grid
+    grid-template-columns: 1.25fr .8fr 1fr .7fr
+    gap: 38px
+    align-items: start
+    min-height: 205px
+    margin-bottom: 0
+  &__logo
+    display: inline-block
+    margin-bottom: 10px
+  &__logo img
+    width: 132px
+    height: auto
+  &__slogan
+    font-size: 12px
+    color: #a49aa9
+  &__subtitle
+    font-family: "Space Grotesk","Noto Sans", sans-serif
+    font-size: 16px
+    line-height: 1.2
+    color: #a77cac
+    text-align: center
+    margin-bottom: 12px
+  &__list
+    display: flex
+    flex-direction: column
+    align-items: center
+    gap: 8px
+    list-style: none
+  &__list li
+    border: 0
+  &__link
+    display: block
+    padding: 0
+    font-size: 14px
+  &__contacts
+    text-align: center
+    font-size: 13px
+    color: #a49aa9
+    display: block
+
+.contacts
+  &__phone
+    color: variables.$color-gold
+    font-size: 18px
+    font-weight: 700
+    margin-bottom: 4px
+  &__item
+    margin-bottom: 4px
+  &__text
+    font-size: 12px
+
+.footer__fast-request
+  text-align: center
+
+.fast-request
+  &__icons
+    display: flex
+    justify-content: center
+    gap: 18px
+    padding: 8px 12px
+    border: 1px solid rgba(255,255,255,.25)
+    border-radius: 16px
+  &__icon-link
+    display: flex
+    align-items: center
+    justify-content: center
+    width: 48px
+    height: 48px
+    background: #a77cac
+    border-radius: 50%
+  &__icon-link img
+    width: 32px
+    height: 32px
+    object-fit: contain
+
+.footer__legal-part
+  display: flex
+  justify-content: space-between
+  align-items: center
+  padding-top: 38px
+  border-top: 1px solid rgba(255,255,255,.1)
+  color: #a49aa9
+  font-size: 12px
+
+@media (max-width: variables.$breakpoint-tablet)
+  .header
+    &__grid
+      grid-template-columns: 1fr auto
+      gap: 20px
+    &__nav
+      grid-column: 1 / -1
+      grid-row: 2
+
+  .hero
+    padding: 80px 0 70px
+    &__grid
+      grid-template-columns: 1fr .8fr
+      gap: 28px
+    &__button
+      min-width: 0
+      width: min(100%,460px)
+
+  .calculator__content
+    padding: 28px 18px
+
+  .calculator-grid
+    grid-template-columns: repeat(6,minmax(0,1fr))
+
+  .calculator
+    &__field-cover
+      grid-column: span 3
+    &__spacer
+      display: none
+    &__button
+      grid-column: span 6
+
+  .footer__info-part
+    grid-template-columns: repeat(2,minmax(0,1fr))
+

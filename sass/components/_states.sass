@@ -1,3 +1,5 @@
+@use "../variables"
+
 .main-button, .service-contact__form .main-button, .not-found-button.main-button
   border: 1px solid transparent
   transition: background-color .2s ease, border-color .2s ease, box-shadow .2s ease, transform .15s ease
@@ -13,13 +15,13 @@
   border-color: transparent
   transform: scale(.98)
 
-.header__nav-list
-  padding: 3px
-
-.header__nav-item:hover
-  background: transparent
-  border-color: transparent
-  transform: none
+.header
+  &__nav-list
+    padding: 3px
+  &__nav-item:hover
+    background: transparent
+    border-color: transparent
+    transform: none
 
 .header__nav-link, .footer__link
   border: 1px solid transparent
@@ -38,12 +40,12 @@
 
 .header__nav-link:hover, .header__nav-link.is-active, .footer__link:hover, .footer__link.is-active
   background-color: #573759
-  border-color: #9426a6
+  border-color: variables.$color-outline
   color: #fff
 
 .header__nav-link:active, .footer__link:active
   background-color: #47204d
-  border-color: #9426a6
+  border-color: variables.$color-outline
 
 .main-card, .service-menu__card
   transition: border-color .25s ease, box-shadow .25s ease
@@ -55,28 +57,27 @@
 .main-card:hover
   background-color: rgba(44, 34, 51, .35)
 
-.fast-request__icon-link
-  background-color: #a77cac
-  border: 1px solid #9426a6
-  transition: background-color .2s ease, box-shadow .2s ease
-
-.fast-request__icon-link:hover
-  background-color: #99639e
-  box-shadow: 0 0 12px rgba(148, 38, 166, .55)
-  transform: none
-  border-color: #9426a6
-
-.fast-request__icon-link:hover img
-  transform: none
-
-.fast-request__icon-link:active
-  background-color: #75457b
-  box-shadow: none
+.fast-request
+  &__icon-link
+    background-color: #a77cac
+    border: 1px solid #9426a6
+    transition: background-color .2s ease, box-shadow .2s ease
+  &__icon-link:hover
+    background-color: #99639e
+    box-shadow: 0 0 12px rgba(148, 38, 166, .55)
+    transform: none
+    border-color: variables.$color-outline
+  &__icon-link:hover img
+    transform: none
+  &__icon-link:active
+    background-color: #75457b
+    box-shadow: none
 
 .calculator__input:focus, .service-contact__form input:focus
-  border-bottom-color: #dfd5df
+  border-bottom-color: variables.$color-soft-text
   box-shadow: 0 2px 0 #9426a6
 
 a:focus-visible, button:focus-visible
   outline: 2px solid #c18bc5
   outline-offset: 3px
+

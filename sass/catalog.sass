@@ -1,28 +1,28 @@
 @use "variables"
 
-.catalog-page
-  background-color: #281b2a
+.catalog
+  &-page
+    background-color: #281b2a
 
-.catalog-main
-  padding: 24px 0 30px
+  &-main
+    padding: 24px 0 30px
 
-.catalog-container
-  display: flex
-  flex-direction: column
-  gap: 40px
+  &-container
+    display: flex
+    flex-direction: column
+    gap: 40px
 
 .catalog-filters
   &__title
     margin: 0 0 14px
-    font-family: variables.$font-title
+    font-family: "Space Grotesk","Noto Sans", sans-serif
     font-size: 24px
     line-height: 1.3
     font-weight: 700
     text-align: center
-
   &__grid
     display: grid
-    grid-template-columns: repeat(12, minmax(0, 1fr))
+    grid-template-columns: repeat(12,minmax(0,1fr))
     gap: 18px
 
 .catalog-filter
@@ -36,20 +36,19 @@
   border: 1px solid #a38029
   border-radius: 16px
   background: #322534
-  color: variables.$color-text
-  font-family: variables.$font-body
+  color: #fff
+  font-family: "Inter",sans-serif
   font-size: 14px
   text-align: left
   cursor: pointer
-  transition: background-color .25s ease, border-color .25s ease, box-shadow .25s ease
-
+  transition: background-color .25s ease,border-color .25s ease,box-shadow .25s ease
   &:hover
     border-color: #c19a35
 
   &.is-open
-    background: rgba(148, 38, 166, .22)
-    border-color: #9426a6
-    box-shadow: 0 0 18px rgba(148, 38, 166, .18)
+    background: rgba(148,38,166,.22)
+    border-color: variables.$color-outline
+    box-shadow: 0 0 18px rgba(148,38,166,.18)
 
   &__arrow
     flex: 0 0 auto
@@ -66,19 +65,17 @@
 .fleet
   &__title
     margin: 0 0 38px
-    font-family: variables.$font-title
+    font-family: "Space Grotesk","Noto Sans", sans-serif
     font-size: 24px
     line-height: 1.35
     font-weight: 700
     text-align: center
-
-    span
-      color: #a38029
-
+  &__title span
+    color: variables.$color-gold
   &__grid
     display: grid
-    grid-template-columns: repeat(3, minmax(0, 1fr))
-    gap: 24px 24px
+    grid-template-columns: repeat(3,minmax(0,1fr))
+    gap: 24px
 
 .plane-card
   min-width: 0
@@ -88,62 +85,55 @@
   padding: 24px
   gap: 16px
   background: #322534
-  border: 1px solid rgba(255, 255, 255, .1)
+  border: 1px solid rgba(255,255,255,.1)
   border-radius: 20px
-  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease
-
+  transition: transform .25s ease,border-color .25s ease,box-shadow .25s ease
   &:hover
-    border-color: #a38029
-
+    transform: translateY(-3px)
+    border-color: rgba(162,123,165,.55)
+    box-shadow: 0 10px 28px rgba(0,0,0,.12)
   &__image-link
     display: block
     width: 100%
     overflow: hidden
     border-radius: 28px
-    background: rgba(255, 255, 255, .06)
-
+    background: rgba(255,255,255,.06)
   &__image
     display: block
     width: 100%
     height: 150px
     object-fit: cover
     border-radius: inherit
-
   &__info
     display: flex
     align-items: center
     justify-content: space-between
     gap: 8px
     min-width: 0
-
   &__description
     min-width: 0
-
   &__name
     overflow: hidden
     color: #a27ba5
-    font-family: variables.$font-title
+    font-family: "Space Grotesk","Noto Sans", sans-serif
     font-size: 18px
     line-height: 1.3
     font-weight: 700
     text-overflow: ellipsis
     white-space: nowrap
-
   &__meta
-    color: #dfd5df
+    color: variables.$color-soft-text
     font-size: 12px
     line-height: 1.4
     white-space: nowrap
-
   &__price
     flex: 0 0 auto
-    color: #a38029
-    font-family: variables.$font-title
+    color: variables.$color-gold
+    font-family: "Space Grotesk","Noto Sans", sans-serif
     font-size: 18px
     line-height: 1.3
     font-weight: 700
     white-space: nowrap
-
   &__action
     display: inline-flex
     align-items: center
@@ -151,26 +141,23 @@
     min-width: 28px
     min-height: 28px
     padding: 0 8px
-    color: #a38029
+    color: variables.$color-gold
     font-size: 18px
     line-height: 1
-    transition: color .2s ease, transform .2s ease
-
-    &:hover
-      color: #dfd5df
-      transform: translateX(4px)
+    transition: color .2s ease,transform .2s ease
+  &__action:hover
+    color: variables.$color-soft-text
+    transform: translateX(4px)
 
 .jet-classes
   padding-top: 24px
-
   &__title
     margin-bottom: 24px
-    font-family: variables.$font-title
+    font-family: "Space Grotesk","Noto Sans", sans-serif
     font-size: 24px
     line-height: 1.3
     font-weight: 700
     text-align: center
-
   &__list
     display: flex
     flex-direction: column
@@ -185,16 +172,13 @@
   padding: 12px 16px
   border-bottom: 1px solid #9426a6
   text-align: center
-
   &__name
     font-size: 14px
     line-height: 1.35
     font-weight: 500
-
   &__details
     font-size: 13px
     line-height: 1.4
-
   &--premium
     margin-top: 18px
     border: 1px solid #a38029
@@ -202,32 +186,30 @@
 
 .plane-card:hover, .plane-card:focus-within
   transform: none
-  border-color: #a38029
+  border-color: variables.$color-gold
   box-shadow: 0 6px 12px -5px rgba(163, 128, 41, .65)
 
-.plane-card__action
-  display: flex
-  position: relative
-  width: 100%
-  margin-top: auto
-  padding: 0
-  justify-content: space-between
-  transform: none
-  color: #a38029
-
-.plane-card__action:hover
-  transform: none
-  color: #a38029
-
-.plane-card__action-label
-  font-size: 12px
-  opacity: 0
-  transition: opacity .25s ease
-
-.plane-card__action-arrow
-  position: absolute
-  left: 8px
-  transition: left .25s ease, transform .25s ease
+.plane-card
+  &__action
+    display: flex
+    position: relative
+    width: 100%
+    margin-top: auto
+    padding: 0
+    justify-content: space-between
+    transform: none
+    color: variables.$color-gold
+  &__action:hover
+    transform: none
+    color: variables.$color-gold
+  &__action-label
+    font-size: 12px
+    opacity: 0
+    transition: opacity .25s ease
+  &__action-arrow
+    position: absolute
+    left: 8px
+    transition: left .25s ease, transform .25s ease
 
 .plane-card:hover .plane-card__action-label, .plane-card:focus-within .plane-card__action-label
   opacity: 1
@@ -237,4 +219,5 @@
   transform: translateX(-100%)
 
 .catalog-filter:active
-  border-color: #9426a6
+  border-color: variables.$color-outline
+
